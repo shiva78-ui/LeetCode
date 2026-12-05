@@ -16,6 +16,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shiva78-ui/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shiva78-ui/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/shiva78-ui/LeetCode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/shiva78-ui/LeetCode/tree/master/0189-rotate-array) |
@@ -90,6 +91,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shiva78-ui/LeetCode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/shiva78-ui/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Binary Search
