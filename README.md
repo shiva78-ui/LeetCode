@@ -18,6 +18,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 | ------- |
 | [0001-two-sum](https://github.com/shiva78-ui/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shiva78-ui/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/shiva78-ui/LeetCode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/shiva78-ui/LeetCode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/shiva78-ui/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -49,6 +50,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shiva78-ui/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/shiva78-ui/LeetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/shiva78-ui/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shiva78-ui/LeetCode/tree/master/0283-move-zeroes) |
@@ -65,6 +67,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/shiva78-ui/LeetCode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/shiva78-ui/LeetCode/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0912-sort-an-array) |
@@ -107,4 +110,12 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/shiva78-ui/LeetCode/tree/master/0238-product-of-array-except-self) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
