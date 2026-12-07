@@ -20,6 +20,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shiva78-ui/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/shiva78-ui/LeetCode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shiva78-ui/LeetCode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/shiva78-ui/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/shiva78-ui/LeetCode/tree/master/0268-missing-number) |
@@ -63,11 +64,13 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shiva78-ui/LeetCode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/shiva78-ui/LeetCode/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0912-sort-an-array) |
@@ -90,11 +93,13 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shiva78-ui/LeetCode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shiva78-ui/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Binary Search
@@ -118,4 +123,8 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shiva78-ui/LeetCode/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
