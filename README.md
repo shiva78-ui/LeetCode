@@ -33,6 +33,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 | [0912-sort-an-array](https://github.com/shiva78-ui/LeetCode/tree/master/0912-sort-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/shiva78-ui/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shiva78-ui/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shiva78-ui/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 | [0189-rotate-array](https://github.com/shiva78-ui/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shiva78-ui/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/shiva78-ui/LeetCode/tree/master/0344-reverse-string) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shiva78-ui/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -132,4 +134,8 @@ A collection of my Data Structures and Algorithms solutions in Java, solved whil
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shiva78-ui/LeetCode/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/shiva78-ui/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
