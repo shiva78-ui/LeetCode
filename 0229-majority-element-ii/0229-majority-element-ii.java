@@ -1,0 +1,15 @@
+class Solution {
+    public List<Integer> majorityElement(int[] nums) {
+        ArrayList<Integer> ans = new ArrayList<>();
+        HashMap<Integer,Integer> map = new HashMap<>();
+        int n = nums.length;
+        int min =(n/3)+1;
+        for(int i = 0; i<nums.length;i++){
+            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
+            if(map.get(nums[i])==min){
+                ans.add(nums[i]);
+            }
+        }
+        return ans;
+    }
+}
